@@ -1,0 +1,8 @@
+{
+  "name": "SorgumTrace UI",
+  "description": "Sorghum supply chain tracking system landing page UI",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
